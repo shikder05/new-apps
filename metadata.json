@@ -1,0 +1,6 @@
+{
+  "name": "Amar Hisab",
+  "description": "Complete offline Android personal finance, people money, shop baki, bank & accounts, and reporting app in Bengali and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
